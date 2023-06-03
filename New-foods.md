@@ -8,4 +8,4 @@
 * **Cooked sausage**: The cooked form of a **raw sausage**. Food points: 5 (2.5 Hunger bars); Saturation restored: 7.35.
 * **Hotdog**: By combining **roasted onions**, **bread** and a **cooked sausage**, you can make a hotdog. Food points: 7 (3.5 Hunger bars); Saturation restored: 9.
 * **Hotdog with Ketchup**: By combining a **hotdog** and a **tomato**, you can make a **Hotdog with Ketchup**. Food points: 8 (4 Hunger bars); Saturation restored: 10.
-* **Pork Rind**: By crafting *raw pork* into *pig fat* and cooking it, you get **pork Rind**. While eating, there is a chance to get Nausea. Based on **Flæskesvær**. Food points: 3 (1.5 Hunger bars); Saturation restored: 3
+* **Pork Rind**: By crafting *raw pork* into *pig fat* and cooking it, you get **pork Rind**. While eating, there is a chance to get Nausea. Based on **Flæskesvær**. Food points: 3 (1.5 Hunger bars); Saturation restored: 3.
