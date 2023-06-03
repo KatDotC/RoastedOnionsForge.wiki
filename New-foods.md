@@ -1,4 +1,4 @@
-New foods:
+**New foods:**
 
 * **Roasted onion**: Based on real life **roasted onions** _(dk. Ristede løg)_. Food points: 5 (2.5 Hunger bars)
 * **Blue Spandauer**: Based on the real life **Spanduer**, except it's filled with blueberries. Food points: 7 (3.5 Hunger bars); Saturation restored: 10.
