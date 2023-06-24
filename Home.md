@@ -14,3 +14,6 @@
 * **Hotdog with Ketchup**: By combining a **hotdog** and a **tomato**, you can make a **Hotdog with Ketchup**. Food points: 8 (4 Hunger bars); Saturation restored: 10.
 * **Pork Rind**: By crafting **raw pork** into **pig fat** and cooking it, you get **pork Rind**. While eating, there is a chance to get Nausea. Based on **Flæskesvær**: Food points: 5 (2.5 Hunger bars); Saturation restored: 4.694201.
 * **Klejner**: By combining 4 wheat in a crafting table, you get 3 unedible **uncooked Klejner**. After putting them in the furnace/oven, the get to (regular) **Klejner**. This is based off of the real life **Klejner** from nordic countries. It is usually being eaten during Christmas. Food points: 3 (1.5 Hunger bars); Saturation restored: 4.111111.
+* **Salmon fillet**: You can craft **salmon fillet** with the help of **raw salmon**. 1 raw salmon = 2 **salmon fillets**. Food points: 1 (0.5 Hunger bars); Saturation restored: 1.
+* **Smoked salmon**: By putting **salmon fillet** into the furnace/oven to cook it, you get **smoked salmon**. Food points: 4 (2 Hunger bars); Saturation restored: 4.
+* **Smørrebrød**: By combining **cabbage**, **bread** and **smoked salmon**, you get the Danish Smørrebrød. There are many types of it, but we did one with **smoked salmon**. Food points: 9 (4.5 Hunger bars); Saturation: 10.
